@@ -1,0 +1,227 @@
+*{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+}
+
+/* ////////////////////////////////////////////////////////////// */
+
+.uppernav{
+      height: 50px;
+      width:90%;
+      border-radius: 25px;
+      padding: 0;
+      background-color: rgba(99, 140, 255, 0.507);
+      filter: blur();
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: 0px 0px 5px black;
+}
+.mainheading{
+      color: rgb(0, 0, 138);
+      font-size: 30px;
+      margin: 20px;
+      text-decoration: none;
+}
+
+/* ////////////////////////////////////////////////////////////// */
+
+.nav{
+      height: 60px;
+      width: 90%;
+      padding: 0;
+      background-color: rgba(0, 17, 63, 0.685);
+      border-radius: 35px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #09115c;
+      box-shadow: 0px 0px 5px black;
+}
+.searchButton{  
+      background-color: #df6400;
+      height: 40px;
+      width: 55px;
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid transparent;
+      border-top-right-radius: 15px ;
+      border-bottom-right-radius: 15px ;    
+}
+.searchButton:hover{
+      background-color: #ffb171;
+      border: 1px solid rgb(129, 0, 0);
+
+}
+.search{
+      height: 40px;
+      width: 60%;
+      padding: 0px 20px;
+      border: 2px solid transparent;
+      border-top-left-radius: 15px ;
+      border-bottom-left-radius: 15px ;
+}
+
+/* /////////////////////////////////////////////////////////////// */
+
+body{    
+      background-image: url(bg-clear.jpg);
+      background-size: cover;
+      height: 100vh;
+      /* width: 100v; */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-around;
+      
+}
+.sunny{
+      background-image: url(sunny.jpg);
+      background-size: cover;
+}
+.clowdy{
+      background-image: url(thunderclowdssun.jpeg);  
+      background-size: cover;
+
+}
+.rainy{
+      background-image: url(thunderstorm.jpg);
+      background-size: cover;
+
+}
+.clear{
+      background-image: url(bg-clear.jpg) ;
+      background-size: cover;
+
+
+}
+/* //////////////////////////////////////////////////////////////// */
+
+.results{
+      padding: 30px;
+      height: 460px;
+      width: 90%;
+      background-color: rgba(99, 140, 255, 0.507);
+      filter: blur();
+      border-radius: 20px;
+      box-shadow: 3px 4px 10px black;
+}
+
+/* ...................................................................... */
+
+#first{
+      height: 40px;
+      width: 100%;
+      background-color: rgba(99, 140, 255, 0.507);
+      box-shadow: 3px 4px 20px rgba(0, 0, 0, 0.5);
+      filter: blur();
+      border-radius: 20px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      color: #09115c;
+
+}
+
+/* ...................................................................... */
+
+#second{
+      height: 80px;
+      width: 100%;
+      background-color: rgba(99, 140, 255, 0.507);
+      box-shadow: 3px 4px 20px rgba(0, 0, 0, 0.5);
+      filter: blur();
+      border-radius: 20px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      color: #09115c;
+}
+.logo{
+      margin-right: 20px;
+      height: 60px;
+      width: 60px;
+      background-size: cover;
+}
+.sunnylogo{
+      background-size: cover;
+      background-image: url(sunlogo.png);
+      
+}
+.clowdylogo{
+      width: 70px;
+      background-size: cover;
+      background-image: url(minorrainlogo.png);
+
+}
+.rainylogo{
+      background-size: cover;
+      background-image: url(rainylogo.png);
+
+}
+.clearlogo{
+      background-size: cover;
+      background-image: url(partlyclowdlogo.png);
+
+}
+
+/* ...................................................................... */
+
+#third{
+      padding: 20px;
+      height: 240px;
+      width: 100%;
+      background-color: rgba(99, 140, 255, 0.507);
+      box-shadow: 3px 4px 20px rgba(0, 0, 0, 0.5);
+      filter: blur();
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-evenly;
+}
+.temp{
+
+      height: 150px;
+      width: 80%;
+      font-size: 120px;
+      text-align: center;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 500;
+      color: #09115c;
+      margin-bottom: 10px;
+}
+.feel{
+      height: 40px;
+      width: 50%;
+      text-align: center;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 500;
+      color: #09115c;
+      font-size: 30px;
+      margin-bottom: 20px;
+}
+.hum{
+      height: 30px;
+      width: 50%;
+      text-align: center;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 500;
+      color: #09115c;
+      font-size: 20px;
+
+}
+
+
